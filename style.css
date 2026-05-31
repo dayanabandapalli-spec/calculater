@@ -1,0 +1,89 @@
+body{
+    background: linear-gradient(to left,pink,white,pink);
+}
+.container{
+    border: 2px solid transparent ;
+    padding: 10px;
+    width: 370px;
+    background-color: white;
+    border-radius: 20px;
+    margin: auto;
+    margin-top: 70px;
+    box-shadow: 0px 0px 10px 5px rgb(214, 97, 117);
+}
+.outscreen{
+    border:2px solid transparent;
+    padding: 25px;
+    width: 315px;
+    height: 35px;
+    color: rgb(67, 13, 22);
+    background-color: aliceblue;
+    font-size:30px;
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 20px;
+    text-align: right;
+    box-shadow: 0px 0px 10px 5px rgb(224, 148, 160);
+    overflow-x:auto;
+    overflow-y: hidden;
+}
+.row{
+    display: flex;
+    flex-direction: row;
+}
+.btn{
+    border: 2px solid transparent;
+    padding: 20px;
+    margin: 10px;
+    width: 80px;
+    text-align: center;
+    border-radius: 35px;
+    font-size: larger;
+    color: white;
+    background-color: rgb(235, 153, 153);
+    font-family:Arial, Helvetica, sans-serif ;
+    box-shadow: 0px 0px 10px 5px pink;
+    transition: scale 0.2s ease-in;
+    cursor: pointer;
+}
+.special{
+    border: 2px solid transparent;
+    padding: 25px;
+    margin: 10px;
+    width: 80px;
+    text-align: center;
+    border-radius: 35px;
+    font-size: large;
+    font-weight: 600;
+    color: white;
+    background-color: rgb(42, 180, 234);
+    font-family: Arial, Helvetica, sans-serif;
+    box-shadow: 0px 0px 10px 5px skyblue;
+    transition: scale 0.2s ease-in;
+    cursor: pointer;
+}
+#factoral{
+    width: 80px;
+    background-color: rgb(42, 180, 234);
+    font-weight: 700;
+    box-shadow: 0px 0px 10px 5px skyblue;
+}
+#equalto{
+    width: 160px;
+    background-color: rgb(134, 215, 12);
+    font-weight: 800;
+    box-shadow: 0px 0px 10px 5px rgb(114, 199, 114);
+}
+#alldelet{
+    background-color: rgb(227, 188, 116);
+    box-shadow: 0px 0px 10px 5px rgb(216, 182, 118);
+}
+#onedelet{
+    background-color: rgb(221, 183, 111);
+    box-shadow: 0px 0px 10px 5px rgb(216, 182, 118);
+}
+.btn:active{
+    transform: scale(1.05);
+}
+.special:active{
+    transform: scale(1.05);
+}
